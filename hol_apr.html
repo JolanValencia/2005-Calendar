@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>April 9 - Araw ng Kagitingan</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(to bottom right, #ffeaa7, #fab1a0);
+      color: #2d3436;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container {
+      max-width: 750px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+    h1 { color: #d35400; font-size: 2.5em; margin-bottom: 10px; }
+    h2 { color: #636e72; margin-top: 0; font-weight: 500; }
+    img {
+      width: 100%; max-width: 420px; border-radius: 12px; margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    p { font-size: 1.2em; line-height: 1.7; color: #2d3436; }
+    .back-button {
+      background: linear-gradient(45deg, #e17055, #d35400);
+      color: white; padding: 12px 24px; border: none; border-radius: 8px;
+      cursor: pointer; font-size: 1.1em; margin-top: 25px;
+    }
+    .back-button:hover { transform: scale(1.07); }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Araw ng Kagitingan</h1>
+    <h2>April 9</h2>
+    <img src="https://i0.wp.com/www.themermaidtravels.com/wp-content/uploads/2016/05/DSC_0567.jpg?resize=640%2C400" alt="Mount Samat Shrine of Valor">
+    <p>
+      <b>Araw ng Kagitingan</b> (Day of Valor) honors the bravery of Filipino and American soldiers
+      during World War II, particularly the Bataan Death March. It reminds Filipinos of courage,
+      sacrifice, and the fight for freedom.
+    </p>	
+    <button onclick="goBack()" class="back-button">⬅ Back</button>
+  </div>
+  <script> function goBack(){ window.history.back(); } </script>
+</body>
+</html>

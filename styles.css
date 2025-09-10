@@ -1,0 +1,136 @@
+/* Reset */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background with overlay */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  z-index: -1;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #0B69E5, #A6CAFF);
+  color: white;
+  padding: 30px 20px;
+  border-radius: 0 0 20px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+header p {
+  margin: 8px 0 0;
+  font-size: 1.2em;
+  color: #f9f9f9;
+}
+
+/* Layout */
+.content-container {
+  display: flex;
+  flex: 1;
+  margin: 20px;
+  gap: 20px;
+}
+
+/* Sidebar */
+aside {
+  flex: 1;
+  background: #ffffffcc;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  max-width: 300px;
+  position: sticky;
+  top: 20px;
+  align-self: flex-start;
+}
+
+aside h2 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #4B352A;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+aside li:last-child {
+  border-bottom: none;
+}
+
+/* Month grid */
+main {
+  flex: 3;
+}
+
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.month-grid a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #6ED6FA;
+  padding: 25px;
+  text-decoration: none;
+  color: #31230c;
+  border-radius: 15px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.month-grid a:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  background: linear-gradient(135deg, #DE7ED2, #f4f4f4);
+  color: #2c1808;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #A6CAFF, #0B69E5);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9em;
+  margin-top: auto;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+}

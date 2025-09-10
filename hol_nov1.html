@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>November 1 - All Saints' Day</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(to bottom right, #b2bec3, #636e72);
+      color: #2d3436;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container {
+      max-width: 750px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+    h1 { color: #2d3436; font-size: 2.5em; margin-bottom: 10px; }
+    h2 { color: #636e72; margin-top: 0; font-weight: 500; }
+    img {
+      width: 100%; max-width: 420px; border-radius: 12px; margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    p { font-size: 1.2em; line-height: 1.7; color: #2d3436; }
+    .back-button {
+      background: linear-gradient(45deg, #636e72, #b2bec3);
+      color: white; padding: 12px 24px; border: none; border-radius: 8px;
+      cursor: pointer; font-size: 1.1em; margin-top: 25px;
+    }
+    .back-button:hover { transform: scale(1.07); }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>All Saints' Day</h1>
+    <h2>November 1</h2>
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/013/116/541/small_2x/all-saints-day-concept-background-vector.jpg" alt="Cemetery on All Saints Day">
+    <p>
+      <b>All Saints' Day</b> is observed on November 1 to honor all saints and departed loved ones.  
+      Families traditionally visit cemeteries, light candles, and offer prayers for the souls of the faithful.
+    </p>	
+    <button onclick="goBack()" class="back-button">⬅ Back</button>
+  </div>
+  <script> function goBack(){ window.history.back(); } </script>
+</body>
+</html>

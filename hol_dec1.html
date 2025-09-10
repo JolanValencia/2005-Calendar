@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>December 25 - Christmas Day</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(to bottom right, #d63031, #e17055);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container {
+      max-width: 750px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      text-align: center;
+      color: #2d3436;
+      animation: fadeIn 1s ease-in-out;
+    }
+    h1 { color: #d63031; font-size: 2.5em; margin-bottom: 10px; }
+    h2 { color: #636e72; margin-top: 0; font-weight: 500; }
+    img {
+      width: 100%; max-width: 420px; border-radius: 12px; margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    p { font-size: 1.2em; line-height: 1.7; }
+    .back-button {
+      background: linear-gradient(45deg, #d63031, #e17055);
+      color: white; padding: 12px 24px; border: none; border-radius: 8px;
+      cursor: pointer; font-size: 1.1em; margin-top: 25px;
+    }
+    .back-button:hover { transform: scale(1.07); }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Christmas Day</h1>
+    <h2>December 25</h2>
+    <img src="https://www.arabnews.com/sites/default/files/styles/n_670_395/public/main-image/2024/12/07/4552354-56524982.jpg?itok=fwJoPklg" alt="Christmas Tree in Manila">
+    <p>
+      <b>Christmas Day</b> is celebrated on December 25 to commemorate the birth of Jesus Christ.  
+      In the Philippines, it is the most festive holiday, marked by family gatherings, gift-giving, and joyful traditions.
+    </p>	
+    <button onclick="goBack()" class="back-button">⬅ Back</button>
+  </div>
+  <script> function goBack(){ window.history.back(); } </script>
+</body>
+</html>

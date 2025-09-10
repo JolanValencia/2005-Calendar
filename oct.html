@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Octover 2005</title>
+    <style>
+        body {
+			font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+			background: linear-gradient(to bottom, #e6e9f0, #d3d8e0);
+			background-image: url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/6b/1b/e6/i-am-blessed-to-be-back.jpg?w=1200&h=700&s=1');
+			background-size: cover;
+			background-position: center; 
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			text-align: center;
+			padding: 20px;
+			color: #333;
+			height: 100vh;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+		}
+
+        h1 {
+            font-size: 2.5rem;
+            color: #222;
+            margin-bottom: 30px;
+            font-weight: 600;
+            text-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+
+        .calendar {
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+            overflow: hidden;
+            table-layout: fixed;
+            width: 100%;
+            max-width: 600px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .calendar:hover {
+            transform: scale(1.02);
+        }
+
+        .calendar th, .calendar td {
+            padding: 14px;
+            text-align: center;
+            font-size: 1.1rem;
+            border: none;
+        }
+
+        .calendar th {
+            background: rgba(240, 240, 240, 0.8);
+            color: #555;
+            font-weight: 500;
+            text-transform: none;
+            backdrop-filter: blur(10px);
+        }
+
+        .calendar td {
+            color: #444;
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out, transform 0.2s ease-in-out;
+        }
+
+        .calendar td:hover {
+            background-color: rgba(0, 122, 255, 0.1);
+            color: #222;
+            transform: scale(1.1);
+        }
+
+        .today {
+            background-color: #007aff;
+            color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 122, 255, 0.4);
+        }
+
+        .holiday a {
+            color: #d9534f;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .holiday a:hover {
+            text-decoration: underline;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #007aff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 500;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 2px 6px rgba(0, 122, 255, 0.4);
+        }
+
+        .nav-links a:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>October 2005</h1>
+    <table class="calendar">
+        <thead>
+            <tr>
+                <th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+            </tr>
+        </thead>
+        <tr>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td>1</td>
+        </tr>
+        <tr>
+            <td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td>
+        </tr>
+        <tr>
+            <td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td>
+        </tr>
+        <tr>
+            <td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td>
+        </tr>
+        <tr>
+            <td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td>
+        </tr>
+        <tr>
+            <td>30</td><td>31</td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+    </table>
+    <div class="nav-links">
+        <a href="sep.html">Previous</a>
+        <a href="index.html">Home</a>
+        <a href="nov.html">Next</a>
+    </div>
+    </div>
+</body>
+</html>
